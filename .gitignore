@@ -1,0 +1,51 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Obsidian workspace files (session state, not content)
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/app.json
+
+# Zotero export cache (per-user local state)
+_zotero_export_cache/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Actual content — users populate their own vaults
+raw/papers/*.md
+raw/conversations/*.md
+raw/notes/*.md
+raw/projects/*.md
+raw/books/*.md
+raw/articles/*.md
+raw/essays/*.md
+raw/reports/*.md
+wiki/papers/*.md
+wiki/concepts/*.md
+wiki/hypotheses/*.md
+wiki/methods/*.md
+wiki/questions/*.md
+wiki/stance/*.md
+wiki/projects/*.md
+wiki/entities/*.md
+wiki/themes/*.md
+wiki/theses/*.md
+wiki/decisions/*.md
+wiki/log/*.md
+
+# But keep .gitkeep files and example files
+!**/.gitkeep
+!examples/**
